@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+.bg-primary-600 {
+    background-color: #1E40AF; /* Example primary color */
+}
+
+.text-primary-600 {
+    color: #1E40AF; /* Example primary color */
+}
