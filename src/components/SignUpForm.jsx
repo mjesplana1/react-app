@@ -1,6 +1,8 @@
 import React from 'react';
+import { useCreateAccount } from '../Context/CreateAccountContext.jsx';
 
-const SignUpForm = ({ onToggleForm }) => {
+const SignUpForm = () => {
+  const { toggleForm } = useCreateAccount();
   return (
     <>
       <section className="bg-gray-50 dark:bg-gray-900">
@@ -16,7 +18,6 @@ const SignUpForm = ({ onToggleForm }) => {
             />
             Flowbite
           </a>
-          <h1>Test</h1>
           <div className="w-full bg-white rounded-lg shadow dark:border md:mt-0 sm:max-w-md xl:p-0 dark:bg-gray-800 dark:border-gray-700">
             <div className="p-6 space-y-4 md:space-y-6 sm:p-8">
               <h1 className="text-xl font-bold leading-tight tracking-tight text-gray-900 md:text-2xl dark:text-white">
@@ -108,7 +109,7 @@ const SignUpForm = ({ onToggleForm }) => {
                 <button
                   type="button"
                   className="text-primary-600 hover:underline dark:text-primary-500 cursor-pointer"
-                  onClick={onToggleForm}
+                  onClick={toggleForm}
                 >
                   Log in
                 </button>

@@ -1,6 +1,8 @@
 import React from 'react';
+import { useCreateAccount } from '../Context/CreateAccountContext.jsx';
 
-const LoginForm = ({ onToggleForm }) => {
+const LoginForm = () => {
+  const { toggleForm } = useCreateAccount();
   return (
     <>
       <section className="bg-gray-50 dark:bg-gray-900">
@@ -93,7 +95,7 @@ const LoginForm = ({ onToggleForm }) => {
                 <button
                   type="button"
                   className="text-primary-600 hover:underline dark:text-primary-500 cursor-pointer"
-                  onClick={onToggleForm}
+                  onClick={toggleForm}
                 >
                   Sign up
                 </button>
